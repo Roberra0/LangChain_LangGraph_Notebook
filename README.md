@@ -1,9 +1,8 @@
-# lang_basics
+# Overview
 
 A self-paced foundations notebook for understanding LangChain (LCEL) and
-LangGraph, written specifically as a bridge between your from-scratch RAG
-project (`../RAG/`) and the AIE8 bootcamp's `04_Production_RAG` LangChain
-assignment (`../ai_eng/code/AIE8/04_Production_RAG/Assignment_Introduction_to_LCEL_and_LangGraph_LangChain_Powered_RAG.ipynb`).
+LangGraph, written specifically as a bridge from your from-scratch RAG
+project (`../RAG/`) 
 
 ## What's here
 
@@ -29,8 +28,7 @@ assignment (`../ai_eng/code/AIE8/04_Production_RAG/Assignment_Introduction_to_LC
 - What the `|` operator actually does to wire Runnables together.
 - How to write an LCEL RAG chain in four lines.
 - What a `StateGraph` is and when to use one instead of an LCEL chain.
-- How to add conditional branching to a graph (the answer to AIE8's
-  Question #2).
+- How to add conditional branching to a graph 
 
 ## Prerequisites
 
